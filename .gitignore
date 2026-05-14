@@ -1,0 +1,9 @@
+target/
+build/
+*.jar
+*.class
+lib/
+snapshot-output/
+*.log
+.idea/
+*.iml
